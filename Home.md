@@ -6,7 +6,7 @@ https://qiita.com/naga3/items/d1a6e8bbd0799159042e
 
 さらに繋いだmysqlへphpから接続するには
 
-```
+``` php
 <?php
 // mysqliクラスのオブジェクトを作成
 $mysqli = new mysqli('mysql:3306', 'root', 'pass', 'test_mysql');
@@ -35,7 +35,7 @@ https://qiita.com/yasumodev/items/bd2ba476f31804d527d3
 
 上のリンクで学べる.
 
-```
+``` bash
 // DB接続例：mysqliクラスをオブジェクト化してから使う
 $mysqli = new mysqli('Host or IP', 'User', 'Pass', 'DBName');
 ```
@@ -78,19 +78,19 @@ mysql:3306
 
 今回は
 
-```
+``` bash
 docker exec -it [コンテナname] bash
 ```
 
 でコンテナに接続. コンテナ内で
 
-```
+``` bash
 mysql -u root -p
 ```
 
 を行ってmysqlへ接続
 
-```
+``` mysql
 create database test_mysql;
 ```
 
