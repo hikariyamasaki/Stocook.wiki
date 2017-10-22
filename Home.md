@@ -4,6 +4,8 @@
 
 ### Docker の コンテナに bashで接続
 
-    docker exec -it コンテナ名 bash
+``` bash
+$docker exec -it コンテナ名 bash
+```
 
 このコマンドでコンテナにログインできる(コンテナ内を直接操作できる)
