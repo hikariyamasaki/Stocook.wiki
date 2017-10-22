@@ -4,6 +4,11 @@ https://qiita.com/naga3/items/d1a6e8bbd0799159042e
 
 ↑これを参考に(というかgit cloneして)LAMP環境を構築
 
+docker compose を実行するコマンドは
+``` bash
+$docker-compose up -d 
+```
+
 さらに繋いだmysqlへphpから接続するには
 
 ``` php
